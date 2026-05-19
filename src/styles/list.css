@@ -1,0 +1,65 @@
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.card strong {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* BOTÕES */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: #3b82f6;
+  border: none;
+  padding: 7px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  padding: 7px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover { background: #2563eb; }
+.delete-btn:hover { background: #dc2626; }

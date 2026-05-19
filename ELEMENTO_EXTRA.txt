@@ -1,0 +1,40 @@
+ELEMENTO EXTRA IMPLEMENTADO
+===========================
+
+Nome:
+Histórico de Consultas do Paciente
+
+Descrição:
+-----------
+Foi adicionado um recurso no sistema de consultório médico que permite visualizar o histórico de consultas de cada paciente.
+
+Esse recurso organiza as consultas realizadas pelo paciente em uma lista, mostrando as informações principais de cada atendimento.
+
+Funcionalidades:
+
+1. Histórico do paciente
+   - Mostra todas as consultas do paciente
+   - Exibe informações de forma organizada
+
+2. Informações da consulta
+   - Data e hora da consulta
+   - Médico responsável
+   - Especialidade
+   - CRM do médico
+
+3. Organização
+   - Consultas exibidas em ordem de data
+   - Facilita a visualização do histórico médico
+
+Tecnologias Utilizadas:
+- React
+- React Router DOM
+- Axios
+- CSS
+
+Localização no projeto:
+- Página: recurso implementado dentro do sistema de consultas/pacientes
+- Estilo: utilizado o CSS já existente do sistema (list.css / global.css)
+- Rota: acesso pela listagem de pacientes
+
+
